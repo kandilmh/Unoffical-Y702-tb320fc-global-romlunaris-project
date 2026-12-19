@@ -1,0 +1,17 @@
+{
+  "response": [
+    {
+      "source_incremental": "1797546379",
+      "filename": "Lunaris-asphalt-incr-2026121807-to-2026121920.zip",
+      "download": "https://github.com/kandilmh/Unoffical-Y702-tb320fc-global-romlunaris-project/releases/download/V10/Lunaris-asphalt-incr-2026121807-to-2026121920.zip",
+      "timestamp": 1797679135,
+      "sha256": "056d54e081f6e33650cde8b73dd8939dd578ecb63c51ef38c82e14050a76ba09",
+      "size": 541001,
+      "version": "3.14",
+      "buildtype": "Community",
+      "device": "asphalt",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 36
+    }
+  ]
+}
